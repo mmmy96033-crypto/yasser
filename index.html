@@ -1,0 +1,2090 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zatuna</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0f172a">
+</head>
+<body>
+
+
+<!-- PAGES SYSTEM (ADD ONLY) -->
+
+<div class="page active" id="home">
+        <div class="card">
+    <h2>Yasser Ayman</h2>
+    <p class="note">شغلك يوصلك بعد 24 ساعة</p>
+    <div class="timer">
+    <svg class="circle" viewBox="0 0 120 120">
+        <circle class="bg" cx="60" cy="60" r="50"></circle>
+        <circle class="progress" cx="60" cy="60" r="50"></circle>
+    </svg>
+
+    <div class="time" id="time">24</div>
+</div>
+</div>
+
+<!-- Intro Card -->
+
+<div class="intro-card">
+
+    <div class="arabic-text">
+        🌐 مرحبًا بكم في موقعي
+هنا هتتعلموا Web Front-End بشكل بسيط وجميل 
+
+الموقع لسه تحت التطوير، وتقدروا تتواصلوا معايا لأي فكرة أو مشروع
+بنقدر نعمل
+ مشاريع كلية
+ مواقع هدية للحبيب أو لأي مناسبة
+أي فكرة في دماغك نحولها لموقع حقيقي Front-End 💻
+    </div>
+
+    <div class="line"></div>
+
+    <div class="english-text">
+        🌐 Welcome to my website
+Here you can learn Web Front-End in a simple and beautiful way 
+
+My website is still under development, and you can contact me anytime
+I can make
+ College projects
+Gift websites for your love or any special occasion
+Any idea in your mind and turn it into a real Front-End website 💻
+    </div>
+</div>
+</div>
+
+<div class="page" id="search">
+       <!-- HEADER -->
+    <div class="learn-header">
+        تعليم البرمجة
+    </div>
+
+    <!-- FLOATING TITLE -->
+    <div class="learn-float">
+        ابدأ رحلتك في تطوير المواقع 
+    </div>
+
+    <!-- CARDS -->
+    <div class="learn-container">
+
+        <div class="learn-card" onclick="showPage('htmlPage')">
+            <i class="fa-brands fa-html5"></i>
+            <span>HTML</span>
+        </div>
+
+        <div class="learn-card" onclick="showPage('cssPage')">
+            <i class="fa-brands fa-css3-alt"></i>
+            <span>CSS</span>
+        </div>
+
+        <div class="learn-card" onclick="showPage('jsPage')">
+            <i class="fa-brands fa-js"></i>
+            <span>JavaScript</span>
+        </div>
+    </div>
+
+    
+    
+    
+</div>
+
+<div class="page" id="messages">
+
+    <div class="projects-card">
+
+        <div class="projects-icon">
+            <i class="fa-solid fa-code"></i>
+        </div>
+
+        <h2>No Projects Yet</h2>
+
+        <p>
+            لا يوجد مشاريع لأن الموقع مازال علي قيد التطوير
+        </p>
+
+    </div>
+    
+<!-- Skills Box -->
+
+<div class="skills-box">
+
+    <!-- HTML -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-brands fa-html5 html"></i>
+            <span>HTML</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress html-bg" style="width:100%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="100">0%</div>
+
+    </div>
+
+    <!-- CSS -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-brands fa-css3-alt css"></i>
+            <span>CSS</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress css-bg" style="width:99%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="99">0%</div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-brands fa-js js"></i>
+            <span>JavaScript</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress js-bg" style="width:85%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="85">0%</div>
+
+    </div>
+
+    <!-- C++ -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-solid fa-code cpp"></i>
+            <span>C++</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress cpp-bg" style="width:60%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="60">0%</div>
+
+    </div>
+
+    <!-- Python -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-brands fa-python python"></i>
+            <span>Python</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress python-bg" style="width:50%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="50">0%</div>
+
+    </div>
+
+    <!-- PHP -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-brands fa-php php"></i>
+            <span>PHP</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress php-bg" style="width:40%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="40">0%</div>
+
+    </div>
+
+    <!-- JSON -->
+    <div class="skill-item">
+
+        <div class="skill-left">
+            <i class="fa-solid fa-database json"></i>
+            <span>JSON</span>
+        </div>
+
+        <div class="skill-bar">
+            <div class="skill-progress json-bg" style="width:30%;"></div>
+        </div>
+
+        <div class="skill-percent" data-target="30">0%</div>
+
+    </div>
+
+</div>
+</div>
+   </div>
+
+
+
+
+
+<div class="page" id="notifications">
+    <!-- Quran Intro Box -->
+
+<div class="quran-box">
+
+    <div class="floating-light"></div>
+
+    <h2 class="quran-title">
+        لعلها تڪون شفيعة لي ولك يوم القيامة
+    </h2>
+
+    <p class="quran-dua">
+        ادعوا لي ولوالديّ ولجدي بالرحمة والمغفرة،
+        وادعوا لڪل مؤمنٍ ومسلمٍ ومسلمةٍ ومؤمنة
+    </p>
+</div>
+<!-- MENU BOXES -->
+<!-- MENU BOXES -->
+
+<div class="menu-grid">
+
+    <div class="menu-box" onclick="showPage('quran')">
+        <i class="fa-solid fa-book-quran"></i>
+        <span>قرآن الڪريم</span>
+    </div>
+
+    <div class="menu-box" onclick="showPage('duaa')">
+        <i class="fa-solid fa-pray"></i>
+        <span>أدعية</span>
+    </div>
+
+    <div class="menu-box" onclick="showPage('hadith')">
+        <i class="fa-solid fa-scroll"></i>
+        <span>أحاديث</span>
+    </div>
+
+    <div class="menu-box" onclick="showPage('adhkar')">
+        <i class="fa-solid fa-mosque"></i>
+        <span>أذڪار</span>
+    </div>
+
+    <div class="menu-box" onclick="showPage('tasbeeh')">
+        <i class="fa-solid fa-circle-notch"></i>
+        <span>تسبيحات</span>
+    </div>
+     <div class="menu-box" onclick="showPage('dailyMessage')">
+        <i class="fa-solid fa-message "></i>
+        <span> رسالة اليوم </span>
+    </div>
+
+</div>
+</div>
+   <div class="page" id="profile">
+
+    <div class="floating-title">My Accounts</div>
+
+    <div class="social-card">
+
+        <!-- صورة -->
+        <div class="avatar">
+            <img src="image.png" alt="profile">
+        </div>
+
+        <!-- اسم -->
+        <h3 class="name">Yasser Ayman</h3>
+
+        <p class="sub">Follow me on social media</p>
+
+        <!-- أيقونات مربعة -->
+        <div class="icon-row">
+            
+            <a href="https://www.facebook.com/share/18JKd6iggQ/" 
+class="icon-box facebook" 
+target="_blank">
+
+    <i class="fa-brands fa-facebook-f"></i>
+
+</a>
+
+           <a href="https://wa.me/201152962834?text=Hello%20Yasser%20Ayman" class="icon-box whatsapp" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<a href="https://www.instagram.com/x_y_ayman_x?igsh=MWExM2Fmd2tjeWQ4bA==" 
+class="icon-box instagram" 
+target="_blank">
+
+    <i class="fa-brands fa-instagram"></i>
+
+</a>
+
+
+<a href="https://www.tiktok.com/@engineering473?_r=1&_t=ZS-96ZyZlb53vo" 
+class="icon-box tiktok" 
+target="_blank">
+
+    <i class="fa-brands fa-tiktok"></i>
+
+</a>
+
+
+        </div>
+    </div>
+    <button id="installBtn" class="install-btn">
+    <i class="fa-solid fa-download"></i>
+    <span>تثبيت التطبيق </span>
+</button>
+</div>
+   
+
+
+
+<!--صفحة القران--> 
+
+<div class="page" id="quran">
+
+<div class="quran-search-wrapper">
+
+    <div class="quran-search-box">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input type="text" id="searchInput"
+               placeholder="ابحث عن سورة...">
+
+    </div>
+</div>
+
+<div id="surahContainer" class="surah-container">
+    
+</div>
+</div>
+
+<div class="page" id="duaa">
+   <!-- HEADER -->
+    <div class="duaa-header">
+        الأدعية
+    </div>
+
+    <!-- DUAA LIST -->
+
+    <div class="duaa-container">
+
+        <div class="duaa-card">
+            <span class="num">1</span>
+            <p>
+                اللهم ارزقنا حبك، وحب من يحبك، وحب كل عمل يقربنا إليك.
+اللهم ثبت قلوبنا على طاعتك، واملأ أرواحنا سلامًا، وارزقنا راحة لا يعلم بها إلا أنت
+            </p>
+        </div>
+
+        <div class="duaa-card">
+            <span class="num">2</span>
+            <p>
+                يارب ارزقنا فرحة تغير تفاصيل أيامنا، ودعوة مستجابة تفتح لنا أبواب السعادة، وخبرًا جميلًا يمحو تعب السنين.
+اللهم اجعل لنا نصيبًا من كل خير تنزله في هذه الأيام، وابعد عنا الحزن والخذلان والوجع.
+            </p>
+        </div>
+
+        <div class="duaa-card">
+            <span class="num">3</span>
+            <p>
+                اللهم إني أستودعك قلبي، وأحلامي، ومستقبلي، وكل ما أخاف عليه، فاحفظه لي بعينك التي لا تنام.
+اللهم لا ترد لنا دعاء، ولا تخيب لنا رجاء، واكتب لنا الخير أينما كان ثم أرضنا به.
+            </p>
+        </div>
+        <div class="duaa-card">
+            <span class="num">4</span>
+            <p>
+                اللهم اجعلنا من عبادك الذين إذا ضاقت بهم الدنيا لجأوا إليك فوسعت عليهم كل شيء.
+اللهم ارزقنا حسن الظن بك، والتوكل عليك، والثقة بأن القادم أجمل برحمتك.
+            </p>
+        </div>
+        <div class="duaa-card">
+            <span class="num">5</span>
+            <p>
+                اللهم إني أسألك أيامًا مليئة بالطمأنينة، وضحكات لا يعقبها حزن، وأحلامًا تتحقق دون تعب.
+اللهم قرب إلينا الخير، وابعد عنا الشر، واغفر لنا ما مضى، وأصلح لنا ما هو آتٍ.
+            </p>
+        </div>
+        <div class="duaa-card">
+            <span class="num">6</span>
+            <p>
+                اللهم ارزقنا راحة البال، وصفاء النفس، وهدوء القلب، والرضا بكل ما كتبته لنا.
+اللهم اجعل القادم في حياتنا أجمل، وأبعد عنا كل ما يؤذينا، واحفظ لنا من نحب.
+            </p>
+        </div>
+        <div class="duaa-card">
+    <span class="num">7</span>
+    <p>
+        يارب لا تجعل في قلوبنا حزنًا إلا أزلته، ولا ضيقًا إلا فرجته، ولا أمنية إلا حققتها لنا.
+اللهم بشرنا بما ننتظر، وافتح لنا أبواب الخير من حيث لا نحتسب، واكتب لنا حياة أجمل مما نتمنى.
+    </p>
+</div>
+<div class="duaa-card">
+    <span class="num">8</span>
+    <p>
+        اللهم اجعل لنا من كل هم فرجًا، ومن كل ضيق مخرجًا، ومن كل تعب راحة، ومن كل دعاء إجابة.
+اللهم ارزقنا القوة حين تضعف أرواحنا، والنور حين تظلم أيامنا، والأمل حين تتعب قلوبنا.
+    </p>
+</div>
+<div class="duaa-card">
+    <span class="num">9</span>
+    <p>
+        اللهم اجبر خاطرنا جبرًا يليق بعظمتك، وارزقنا راحة لا تزول، وسعادة تملأ قلوبنا، وطمأنينة تجعلنا ننام دون قلق أو خوف.
+اللهم إني أسألك فرجًا قريبًا، ورزقًا واسعًا، وقلبًا مطمئنًا، ودعوة لا تُرد، وحلمًا يتحقق، وأيامًا جميلة لا يضيق فيها صدرنا.
+    </p>
+</div>
+
+        <div class="duaa-card">
+            <span class="num">10</span>
+            <p>
+                اللهم ارزقني فرحة قريبة، وخبرًا جميلًا، وأيامًا مليئة بالسلام والراحة.
+اللهم اجعلني دائم الحمد لك، دائم القرب منك، وارزقني رضاك والجنة. 
+            </p>
+        </div>
+        
+        <div class="duaa-card">
+            <span class="num">11</span>
+            <p>
+                يارب اجعل لي نصيبًا من السعادة لا ينقطع، ومن الرزق ما يكفيني، ومن الرحمة ما يطمئن قلبي.
+اللهم ابعد عني كل حزن، وكل خيبة، وكل أمر يؤلم قلبي، وعوضني خيرًا جميلًا ينسيني ما مضى.
+            </p>
+        </div>
+        
+        <div class="duaa-card">
+            <span class="num">12</span>
+            <p>
+                اللهم ارزقني راحة البال، وسكينة النفس، وهدوء الروح، واجعلني من عبادك الذين إذا دعوك أجبتهم وإذا استغفروك غفرت لهم.
+اللهم إني أستودعك أحلامي، وأمنياتي، ومستقبلي، وكل شيء أخاف فقدانه، فاحفظه لي يا كريم.
+            </p>
+        </div>
+        
+        <div class="duaa-card">
+            <span class="num">13</span>
+            <p>
+                يارب اجعل أيامي القادمة أجمل مما تمنيت، وافتح لي أبواب الخير والرزق والسعادة من حيث لا أحتسب.
+اللهم لا تجعلني أضيق من هموم الدنيا، واجعلني دائمًا مطمئن القلب بك.
+            </p>
+        </div>
+        
+         <div class="duaa-card">
+            <span class="num">14</span>
+            <p>
+               اللهم إني أسألك راحةً تمس قلبي، وفرحةً تغير أيامي، ودعوةً مستجابة تمحو بها كل حزن يسكن داخلي.
+اللهم ارزقني طمأنينة لا تنتهي، ونورًا يضيء طريقي، وقلبًا لا يحمل إلا الخير 
+            </p>
+        </div>
+          <div class="duaa-card">
+      <span class="num">15</span>
+      <p>
+          اللهم اجعل لي من كل ألم حكمة، ومن كل ابتلاء رفعة، ومن كل تأخير خيرًا أعظم مما أريد.
+اللهم اجبرني جبرًا يليق بعظمتك، واجعل أيامي القادمة مليئة بالبشائر التي تفرح قلبي
+      </p>
+  </div>
+    <div class="duaa-card">
+      <span class="num">16</span>
+      <p>
+        اللهم ارزقني بداية أجمل مما مضى، ونهاية خير مما أتمنى، وحياة مليئة بالرضا والسكينة.
+اللهم لا تتركني لنفسي طرفة عين، وكن معي في كل خطوة أخطوها، وفي كل قرار أختاره.  
+      </p>
+  </div>
+    <div class="duaa-card">
+      <span class="num">17</span>
+      <p>
+        يارب إذا ضاقت بي الدنيا فافتح لي أبواب فرجك، وإذا أظلمت طريقي فأنر لي بنورك، وإذا تعبت روحي فأرحها بذكرك.  
+      </p>
+  </div>
+    <div class="duaa-card">
+      <span class="num">18</span>
+      <p>
+       اللهم اجعل قلبي خفيفًا من هموم الدنيا، وثقيلًا بالإيمان، وارزقني نفسًا راضية مهما كانت الظروف، وقلبًا لا يعرف القنوط.   
+      </p>
+  </div>
+    <div class="duaa-card">
+      <span class="num">19</span>
+      <p>
+        اللهم يا واسع الرحمة، يا منزل السكينة على القلوب، اجعل لي من لطفك نصيبًا لا ينقطع، ومن كرمك عطاءً لا يُعد، ومن فضلك بابًا لا يُغلق.  
+      </p>
+  </div>
+    <div class="duaa-card">
+      <span class="num">20</span>
+      <p>
+          اللهم اجعلني عبدًا قريبًا منك، لا يضيق له صدر، ولا ينكسر له قلب، ولا يُرد له دعاء
+      </p>
+  </div>
+    <div class="duaa-card">
+      <span class="num">21</span>
+      <p>
+        اللهم ارزقني نورًا في وجهي، وبركة في عملي، وسكينة في روحي، وحفظًا من كل سوء.
+اللهم اجعل لي نصيبًا من كل خير ترزقه لعبادك، واغفر لي ما مضى، وأصلح لي ما هو آتٍ.  
+      </p>
+  </div>
+   <div class="duaa-card">
+            <span class="num">22</span>
+            <p>
+              يارب ارزقني راحة لا تنتهي، واطمئنانًا يملأ صدري، وسعادة تبقى معي مهما تغيرت الأيام.
+اللهم اجعلني ممن إذا سألوك أعطيتهم، وإذا دعوك أجبتهم، وإذا توكلوا عليك كفيتهم.  
+            </p>
+        </div>
+    <div class="duaa-card">
+      <span class="num">23</span>
+      <p>
+        اللهم اجعل لي من كل ضيق مخرجًا، ومن كل هم فرجًا، ومن كل دعاء قبولًا واستجابة.
+اللهم طهر قلبي من كل حزن، ومن كل خوف، ومن كل شيء لا يعلمه إلا أنت.  
+      </p>
+  </div>
+    <div class="duaa-card">
+            <span class="num">24</span>
+            <p>
+              اللهم إني أسألك سعة في الرزق، وراحة في القلب، وبركة في العمر، وتيسيرًا لكل أمر تعسر عليّ.  
+            </p>
+        </div>
+  <div class="duaa-card">
+            <span class="num">25</span>
+            <p>
+               يارب لا تجعل في حياتي حزنًا إلا بدّلته فرحًا، ولا ضيقًا إلا وسّعته، ولا ألمًا إلا شفيته.
+اللهم ارزقني قلبًا لا يحمل إلا الخير، ونفسًا لا ترى إلا الجميل، وعينًا لا تبصر إلا النعم 
+            </p>
+        </div>
+        <!-- كرر هنا لحد 100 دعاء -->
+        <!-- كل ما تزود انسخ نفس الكارت وعدل الرقم والنص -->
+
+    </div> 
+</div>
+
+<div class="page" id="hadith">
+    
+   
+    <!-- HEADER -->
+    <div class="hadith-header">
+        الأحاديث
+    </div>
+
+    <!-- HADITH CONTAINER -->
+    <div class="hadith-container">
+
+        <!-- CARD 1 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن الصبر
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+                قال رسول الله ﷺ: 
+                <br />
+                «وما يُعطى أحدٌ عطاءً خيرًا وأوسع من الصبر» 
+                <br />
+                (متفق عليه)
+            </p>
+
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن الرحمة
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+                قال رسول الله ﷺ: 
+                <br />
+                «الرَّاحمون يرحمهم الرحمن، ارحموا من في الأرض يرحمكم من في السماء»
+                <br />
+                (رواه الترمذي)
+            </p>
+        </div>
+                <!-- CARD 2 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن بر الوالدين 
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+                قال رسول الله ﷺ: 
+                <br />
+                «رغم أنفه، ثم رغم أنفه، ثم رغم أنفه» قيل: من يا رسول الله؟ قال: «من أدرك والديه عند الكبر أحدهما أو كليهما ثم لم يدخل الجنة»
+                <br />
+                (رواه مسلم)
+            </p>
+        </div>
+                <!-- CARD 2 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن الصحبة 
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+                 قال رسول الله ﷺ: 
+                 <br />
+                 «المرء على دين خليله فلينظر أحدكم من يخالل»
+                 <br />
+                 (رواه أبو داود والترمذي)
+            </p>
+        </div>
+                <!-- CARD 2 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن الصلاة 
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+                قال رسول الله ﷺ: 
+                <br />
+                «العهد الذي بيننا وبينهم الصلاة، فمن تركها فقد كفر»
+                <br />
+                (رواه الترمذي والنسائي)
+            </p>
+        </div>
+                <!-- CARD 2 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن الصدقه
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+                  قال رسول الله ﷺ: <br />
+                  «الصدقة تطفئ الخطيئة كما يطفئ الماء النار»
+                  <br />
+                  (رواه الترمذي)
+            </p>
+        </div>
+                <!-- CARD 2 -->
+        <div class="hadith-card">
+
+            <h3 class="hadith-title">
+                حديث عن الجار
+            </h3>
+
+            <div class="hadith-line"></div>
+
+            <p class="hadith-text">
+               قال رسول الله ﷺ: 
+               <br />
+               «ما زال جبريل يوصيني بالجار حتى ظننت أنه سيورثه»
+               <br>
+               (متفق عليه)  
+            </p>
+        </div>
+        
+        
+        
+    </div>
+</div>
+
+<div class="page" id="adhkar">
+
+
+    <!-- HEADER -->
+    <div class="adhkar-header">
+        الأذكار
+    </div>
+
+    <!-- ADHKAR CONTAINER -->
+    <div class="adhkar-container">
+
+        <!-- CARD 1 -->
+        <div class="adhkar-card">
+
+            <h3 class="adhkar-title">
+                أذكار الصباح - أذكار المساء
+            </h3>
+
+            <div class="adhkar-line"></div>
+
+            <p class="adhkar-text">
+                سُورَةُ الإِخْلَاصِ
+<br />
+بِسْمِ ٱللهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+<br>
+قُلْ هُوَ ٱللهُ أَحَدٌ * ٱللهُ ٱلصَّمَدُ * لَمْ يَلِدْ وَلَمْ يُولَدْ * وَلَمْ يَكُن لَّهُۥ كُفُوًا أَحَدٌ *
+<br />
+سُورَةُ الْفَلَقِ
+<br>
+بِسْمِ ٱللهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+<br />
+قُلْ أَعُوذُ بِرَبِّ ٱلْفَلَقِ * مِن شَرِّ مَا خَلَقَ * وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ * وَمِن شَرِّ ٱلنَّفَّـٰثَـٰتِ فِى ٱلْعُقَدِ * وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ *
+<br />
+سُورَةُ النَّاسِ
+<br />
+بِسْمِ ٱللهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ
+<br />
+قُلْ أَعُوذُ بِرَبِّ ٱلنَّاسِ * مَلِكِ ٱلنَّاسِ * إِلَـٰهِ ٱلنَّاسِ * مِن شَرِّ ٱلْوَسْوَاسِ ٱلْخَنَّاسِ * ٱلَّذِى يُوَسْوِسُ فِى صُدُورِ ٱلنَّاسِ * مِنَ ٱلْجِنَّةِ وَٱلنَّاسِ *
+<br />
+
+المصدر: البخاري 5017، أبو داود 5056، الترمذي 3402
+            </p>
+            
+             <div class="adhkar-line"></div>
+             
+<p class="adhkar-text">
+              أَسْتَغْفِرُ اللَّهَ وَأَتُوبُ إِلَيْهِ  
+            </p>
+
+ <div class="adhkar-line"></div>
+ 
+ 
+            <p class="adhkar-text">
+               اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً، وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً 
+            </p>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="adhkar-card">
+
+            <h3 class="adhkar-title">
+                 أذكار سماع الأذان
+            </h3>
+
+            <div class="adhkar-line"></div>
+
+            <p class="adhkar-text">
+               يَقُولُ مِثْلَ مَا يَقُولُ المُؤَذِّنُ إِلاَّ فِي ((حَيَّ عَلَى الصَّلَاةِ وَحَيَّ عَلَى الْفَلَاحِ)) فَيقُولُ: ((لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللَّهِ))
+               <br />
+المصدر: البخاري 152:1 
+            </p>
+             <div class="adhkar-line"></div>
+             
+                         <p class="adhkar-text">
+                            اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّداً الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَاماً مَحْمُوداً الَّذِي وَعَدْتَهُ، إَنَّكَ لَا تُخْلِفُ الْمِيعَادَ.
+                            <br />
+المصدر: البخاري 152:1 
+                             
+                         </p>
+        </div>
+        
+        
+        
+      <div class="adhkar-card">
+
+           <h3 class="adhkar-title">
+                  أذكار بعد التشهد
+           </h3>
+
+            <div class="adhkar-line"></div>
+
+            <p class="adhkar-text">
+                
+                اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَسِيحِ الدَّجَّالِ، وَأَعُوذُ بِكَ مِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ. اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ الْمَأْثَمِ وَالْمَغْرَمِ.
+<br />
+المصدر: البخاري 202:1، مسلم 412:1
+            </p>
+             <div class="adhkar-line"></div>
+             
+         <p class="adhkar-text">
+            اللَّهُمَّ إِنِّي ظَلَمْتُ نَفْسِي ظُلْماً كَثِيراً، وَلَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ، فَاغْفِرْ لِي مَغْفِرَةً مِنْ عِنْدِكَ وَارْحَمْنِي إِنَّكَ أَنْتَ الْغَفُورُ الرَّحِيمُ.
+<br />
+المصدر: البخاري 168:8، مسلم 2078:4                 
+         </p>
+         
+          <div class="adhkar-line"></div>
+          <p class="adhkar-text">
+              اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ، وَمَا أَعْلَنْتُ، وَمَا أَسْرَفْتُ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي. أَنْتَ الْمُقَدِّمُ، وَأَنْتَ الْمُؤَخِّرُ لَا إِلهَ إِلَاَّ أَنْتَ.
+<br />
+المصدر: مسلم 534:1  
+            </p>
+        </div>
+        
+        
+     <div class="adhkar-card">
+
+           <h3 class="adhkar-title">
+                 أذكار بعد الصلاة 
+           </h3>
+
+            <div class="adhkar-line"></div>
+
+            <p class="adhkar-text">
+         
+         أَسْتَغْفِرُ اللَّهَ . (ثَلاثاً) اللَّهُمَّ أَنْتَ السَّلاَمُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ يَا ذَا الْجَلَالِ وَالإِكْرَامِ .
+<br />
+المصدر: مسلم 414:1
+            </p>
+             <div class="adhkar-line"></div>
+             
+         <p class="adhkar-text">
+            لَا إلَهَ إِلاَّ اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ.
+<br />
+المصدر: البخاري 255:1، مسلم 414:1                 
+         </p>
+          <div class="adhkar-line"></div>
+          <p class="adhkar-text">
+             سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَاللَّهُ أَكْبَرُ. (ثلاثاً وثلاثين) لَا إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ .
+<br />
+المصدر: مسلم 415:1   
+            </p>
+             <div class="adhkar-line"></div>
+             <p class="adhkar-text">
+               اللهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ.
+<br />
+المصدر: سورة البقرة 255:2 
+            </p>
+             <div class="adhkar-line"></div>
+             <p class="adhkar-text">
+              لَا إِلَهَ إِلَّا اللَّهُ وَحَدْهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِي وَيُمِيتُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ.
+<br />
+المصدر: الترمذي 515:5  
+            </p>
+             <div class="adhkar-line"></div>
+            <p class="adhkar-text">
+              اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْماً نَافِعاً وَرِزْقاً طَيِّباً، وَعَمَلاً مُتَقَبَّلاً .
+<br />
+المصدر: ابن ماجه 152:1  
+            </p>
+             <div class="adhkar-line"></div>
+             <p class="adhkar-text">
+                سورة : الأخلاص و الفلق و الناس (3) 
+            </p>
+        </div>
+      <div class="adhkar-card">
+
+           <h3 class="adhkar-title">
+                 أذكار بعد لأنتهاء من الوضوء  
+           </h3>
+
+            <div class="adhkar-line"></div>
+
+            <p class="adhkar-text">
+         أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ وَأَشْهَدُ أَنَّ مُحَمَّداً عَبْدُهُ وَرَسُولُهُ.
+<br />
+المصدر: مسلم 1:209
+            </p>
+             <div class="adhkar-line"></div>
+             
+         <p class="adhkar-text">
+            اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ
+<br />
+المصدر: الترمذي 1:78                 
+         </p>
+          <div class="adhkar-line"></div>
+          <p class="adhkar-text">
+               سُبْحانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ أَنْتَ، أَسْتَغْفِرُكَ وَأَتوبُ إِلَيْكَ
+<br />
+المصدر: النسائي 173 
+            </p>
+        </div>
+
+    </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="page" id="tasbeeh">
+<!-- TASBEEH HEADER -->
+<div class="tasbeeh-header">
+    تسبيحاتي
+</div>
+
+<!-- TASBEEH BOX -->
+<div class="tasbeeh-box">
+
+    <!-- الذكر -->
+    <div class="zekr-screen" id="zekrText">
+        سبحان الله العظيم
+    </div>
+
+    <!-- hint -->
+    <div class="reward-text">
+        اسحب يمين للحصول على ذكر جديد
+    </div>
+
+    <!-- العداد -->
+    <div class="tasbeeh-count" id="count">
+        0
+    </div>
+
+</div>
+
+<!-- زر التسبيح -->
+<button class="tasbeeh-btn" id="tasbeehBtn">
+    أذڪر ربك ڪثيراً
+</button>
+
+<!-- عداد الحسنات -->
+<div class="reward-bar">
+
+    <div class="reward-text">
+        الحسنة بي عشر أمثالها أذڪر ربك ڪثيرا 
+    </div>
+
+    <div class="reward-circle" id="rewardCount">
+        0
+    </div>
+</div>
+</div>
+
+ 
+<div class="page" id="dailyMessage">
+
+    <div class="message-box">
+
+        <!-- TOP INFO -->
+        <div class="msg-top">
+
+            <div class="msg-date">
+                <i class="fa-solid fa-calendar"></i>
+                <span id="todayDate"></span>
+            </div>
+
+            <div class="msg-time">
+                <i class="fa-solid fa-clock"></i>
+                <span id="currentTime"></span>
+            </div>
+
+        </div>
+        <div class="msg-daily-title">
+    رسالة اليوم
+</div>
+        <!-- MESSAGE -->
+        <div class="msg-text" id="dailyText">
+            رسالة اليوم
+        </div>
+        <div class="msg-credit">
+     Zatuna من تطبيق 
+</div>
+    </div>
+</div>
+
+
+
+
+<div class="page" id="htmlPage">
+    <!-- HEADER IMAGE -->
+<div class="html-hero">
+    
+    <div class="story-slider">
+
+    <div class="track" id="track">
+
+        <img src="Html1.jpg" class="slide">
+                <img src="Html2.jpg" class="slide">
+        <img src="Html3.jpg" class="slide">
+        <img src="Html4.jpg" class="slide">
+        <img src="Html5.jpg" class="slide">
+        <img src="Html6.jpg" class="slide">
+        <img src="Html7.jpg" class="slide">
+        <img src="Html9.jpg" class="slide">
+
+
+
+
+
+    </div>
+    <div class="dots" id="dots">
+    </div>
+</div>
+</div>
+<!-- PDF LIST -->
+<div class="pdf-list">
+
+<div class="pdf-item">
+
+    <div class="pdf-info">
+        <span class="pdf-name">HTML Basics</span>
+    </div>
+
+<div class="pdf-actions">
+
+    <a href="https://drive.google.com/file/d/1FguyPNaN0EJVRLWn7hIAkr-dhwYE2_Ka/view?usp=drivesdk" target="_blank" class="pdf-btn">
+        <i class="fa-solid fa-book-open"></i>
+    </a>
+
+  <a href="javascript:void(0)" onclick="startDownload('https://drive.google.com/file/d/1FguyPNaN0EJVRLWn7hIAkr-dhwYE2_Ka/view?usp=drivesdk')" class="pdf-btn">
+        <i class="fa-solid fa-download"></i>
+    </a>
+
+</div>
+</div>
+</div>
+
+<!-- DOWNLOAD MODAL -->
+<div class="download-modal" id="downloadModal">
+
+    <div class="modal-box">
+
+        <div class="modal-title">
+            Loading file....
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress" id="progress"></div>
+        </div>
+
+        <div class="percent" id="percent">0%</div>
+
+        <button class="cancel-btn" onclick="cancelDownload()">No</button>
+
+        <div class="done-text" id="doneText">The file has been uploaded</div>
+
+    </div>
+</div>
+</div>
+
+<div class="page" id="cssPage">
+
+<!-- HEADER IMAGE (نفس HTML PAGE) -->
+<div class="html-hero">
+
+    <div class="story-slider">
+
+        <div class="track" id="track-css">
+
+            <img src="css1.jpg" class="slide">
+            <img src="css2.jpg" class="slide">
+            <img src="css3.jpg" class="slide">
+            <img src="css4.jpg" class="slide">
+                        <img src="css5.jpg" class="slide">
+
+        </div>
+
+        <div class="dots" id="dots-css"></div>
+
+    </div>
+</div>
+
+<!-- PDF LIST -->
+<div class="pdf-list">
+
+    <div class="pdf-item">
+
+        <div class="pdf-info">
+            <span class="pdf-name">CSS Basics</span>
+        </div>
+
+        <div class="pdf-actions">
+
+            <a href="https://drive.google.com/file/d/178C9P-RiGjnOzR4FGjJ8WlEunIqWOE4S/view?usp=drivesdk" target="_blank" class="pdf-btn">
+                <i class="fa-solid fa-book-open"></i>
+            </a>
+
+            <a href="javascript:void(0)" onclick="startDownload('https://drive.google.com/file/d/178C9P-RiGjnOzR4FGjJ8WlEunIqWOE4S/view?usp=drivesdk')" class="pdf-btn">
+                <i class="fa-solid fa-download"></i>
+            </a>
+        </div>
+    </div>
+</div>
+</div>
+
+
+<div class="page" id="jsPage">
+
+<!-- HEADER IMAGE -->
+<div class="html-hero">
+
+    <div class="story-slider">
+
+        <div class="track" id="track-js">
+        <img src="j1.jpg" class="slide">
+                        
+            <img src="js2.jpg" class="slide">
+            <img src="js3.jpg" class="slide">
+            <img src="js4.jpg" class="slide">
+            <img src="js5.jpg" class="slide">
+            <img src="js6.jpg" class="slide">
+            <img src="js7.jpg" class="slide">
+
+        </div>
+
+        <div class="dots" id="dots-js"></div>
+
+    </div>
+</div>
+
+<!-- PDF LIST -->
+<div class="pdf-list">
+
+    <div class="pdf-item">
+
+        <div class="pdf-info">
+            <span class="pdf-name">JavaScript Basics</span>
+        </div>
+
+        <div class="pdf-actions">
+
+            <a href="https://drive.google.com/file/d/1l5f6ws32QofHMZv2yozQaz1wkU8ixNZp/view?usp=drivesdk" target="_blank" class="pdf-btn">
+                <i class="fa-solid fa-book-open"></i>
+            </a>
+
+            <a href="javascript:void(0)" onclick="startDownload('https://drive.google.com/file/d/1l5f6ws32QofHMZv2yozQaz1wkU8ixNZp/view?usp=drivesdk')" class="pdf-btn">
+                <i class="fa-solid fa-download"></i>
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</div>
+
+
+
+
+<!-- Bottom Navigation Bar -->
+<div class="bottom-bar">
+
+<button class="nav-btn" onclick="showPage('home')">
+    <i class="fa-solid fa-house"></i>
+    <span>Home</span>
+</button>
+
+<button class="nav-btn" onclick="showPage('search')">
+    <i class="fa-solid fa-laptop-code"></i>
+    <span>Learning</span>
+</button>
+
+<button class="nav-btn" onclick="showPage('messages')">
+    <i class="fa-solid fa-code"></i>
+    <span>Projects</span>
+</button>
+
+<button class="nav-btn" onclick="showPage('notifications')">
+    <i class="fa-solid fa-book-quran"></i>
+    <span>Quran
+</span>
+</button>
+
+<button class="nav-btn" onclick="showPage('profile')">
+    <i class="fa-solid fa-id-card"></i>
+    <span>Account</span>
+</button>
+</div>
+
+
+
+<!-- TOP BAR -->
+<div class="top-bar">
+
+    <!-- LEFT: LOGO + NAME -->
+    <div class="brand">
+    <span>Zatuna</span>
+        <img src="logo.png" alt="logo">
+      
+    </div>
+
+    <!-- RIGHT: THEME BUTTON -->
+    <button id="themeBtn" class="theme-btn">
+        <i id="themeIcon" class="fa-solid fa-sun"></i>
+    </button>
+
+</div>
+
+
+<canvas id="meteorCanvas"></canvas>
+
+
+
+
+
+
+    <script>
+     const body = document.body;
+const btn = document.getElementById("themeBtn");
+const icon = document.getElementById("themeIcon");
+
+// تحميل الحالة المحفوظة
+if (localStorage.getItem("theme") === "dark") {
+    body.classList.add("dark");
+    icon.classList.remove("fa-sun");
+    icon.classList.add("fa-moon");
+}
+
+// تغيير الثيم
+btn.addEventListener("click", () => {
+    body.classList.toggle("dark");
+
+    if (body.classList.contains("dark")) {
+        icon.classList.remove("fa-sun");
+        icon.classList.add("fa-moon");
+        localStorage.setItem("theme", "dark");
+    } else {
+        icon.classList.remove("fa-moon");
+        icon.classList.add("fa-sun");
+        localStorage.setItem("theme", "light");
+    }
+});
+
+const canvas = document.getElementById("meteorCanvas");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let meteors = [];
+
+function createMeteor() {
+    return {
+        // يغطي العرض كله من أول الشمال لآخر اليمين
+        x: Math.random() * canvas.width,
+
+        // يبدأ من فوق خارج الشاشة (عشان ينزل يغطي الصفحة كلها)
+        y: -Math.random() * canvas.height,
+
+        length: Math.random() * 140 + 60,
+
+        // حركة هادية
+        speed: Math.random() * 1.2 + 0.4,
+
+        // ميل ثابت واقعي
+        angle: Math.PI / 4 + (Math.random() * 0.08),
+
+        opacity: Math.random() * 0.5 + 0.3,
+
+        fade: Math.random() * 0.002 + 0.001
+    };
+}
+
+function drawMeteor(m) {
+    ctx.beginPath();
+    ctx.moveTo(m.x, m.y);
+    ctx.lineTo(
+        m.x - m.length * Math.cos(m.angle),
+        m.y - m.length * Math.sin(m.angle)
+    );
+
+    ctx.strokeStyle = `rgba(255,255,255,${m.opacity})`;
+    ctx.lineWidth = 1.2;
+    ctx.shadowBlur = 6;
+    ctx.shadowColor = "white";
+    ctx.stroke();
+}
+
+function update() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+    // تغطية مستمرة للشاشة كلها
+    if (meteors.length < 120 && Math.random() < 0.35) {
+        meteors.push(createMeteor());
+    }
+
+    meteors.forEach((m, i) => {
+        m.x += m.speed;
+        m.y += m.speed * 1.2;
+
+        m.opacity -= m.fade;
+
+        drawMeteor(m);
+
+        // إعادة توليد مستمرة عشان الشاشة تفضل مليانة
+        if (m.opacity <= 0 || m.y > canvas.height) {
+            meteors.splice(i, 1);
+        }
+    });
+
+    requestAnimationFrame(update);
+}
+
+update();
+
+// resize
+window.addEventListener("resize", () => {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+});
+
+
+
+
+const timeEl = document.getElementById("time");
+const progress = document.querySelector(".progress");
+
+const FULL_DASH = 314;
+
+// 24 ساعة بالملي ثانية
+const TOTAL_TIME = 24 * 60 * 60 * 1000;
+
+// لو مفيش وقت محفوظ نبدأ جديد
+let startTime = localStorage.getItem("startTime");
+
+if (!startTime) {
+    startTime = Date.now();
+    localStorage.setItem("startTime", startTime);
+} else {
+    startTime = Number(startTime);
+}
+
+// صوت
+const sound = new Audio("bf.mp3");
+
+function updateCircle() {
+    const now = Date.now();
+    const elapsed = now - startTime;
+    const remaining = TOTAL_TIME - elapsed;
+
+    // لو خلص
+    if (remaining <= 0) {
+        startTime = Date.now();
+        localStorage.setItem("startTime", startTime);
+
+        if (sound) {
+            sound.play().catch(() => {});
+        }
+    }
+
+    // حساب النسبة
+    const percent = Math.max(remaining / TOTAL_TIME, 0);
+    const offset = FULL_DASH * (1 - percent);
+
+    progress.style.strokeDashoffset = offset;
+
+    // تحويل لساعة (اختياري عرض رقم)
+    const hours = Math.ceil(remaining / (1000 * 60 * 60));
+    timeEl.textContent = hours;
+}
+
+// تحديث بالملي ثانية (سريع وسلس)
+setInterval(updateCircle, 100);
+
+updateCircle();
+
+
+
+
+function showPage(pageId) {
+
+    document.querySelectorAll(".page").forEach(p => {
+        p.classList.remove("active");
+    });
+
+    document.getElementById(pageId).classList.add("active");
+}
+
+
+
+
+
+
+
+
+const surahs = [
+"الفاتحة","البقرة","آل عمران","النساء","المائدة","الأنعام","الأعراف","الأنفال","التوبة","يونس",
+"هود","يوسف","الرعد","إبراهيم","الحجر","النحل","الإسراء","الكهف","مريم","طه",
+"الأنبياء","الحج","المؤمنون","النور","الفرقان","الشعراء","النمل","القصص","العنكبوت","الروم",
+"لقمان","السجدة","الأحزاب","سبأ","فاطر","يس","الصافات","ص","الزمر","غافر",
+"فصلت","الشورى","الزخرف","الدخان","الجاثية","الأحقاف","محمد","الفتح","الحجرات","ق",
+"الذاريات","الطور","النجم","القمر","الرحمن","الواقعة","الحديد","المجادلة","الحشر","الممتحنة",
+"الصف","الجمعة","المنافقون","التغابن","الطلاق","التحريم","الملك","القلم","الحاقة","المعارج",
+"نوح","الجن","المزمل","المدثر","القيامة","الإنسان","المرسلات","النبأ","النازعات","عبس",
+"التكوير","الانفطار","المطففين","الانشقاق","البروج","الطارق","الأعلى","الغاشية","الفجر","البلد",
+"الشمس","الليل","الضحى","الشرح","التين","العلق","القدر","البينة","الزلزلة","العاديات",
+"القارعة","التكاثر","العصر","الهمزة","الفيل","قريش","الماعون","الكوثر","الكافرون","النصر",
+"المسد","الإخلاص"
+];
+
+// روابط السور (بالإنجليزي للمصحف الإلكتروني)
+const surahLinks = [
+"al-fatihah","al-baqarah","aal-e-imran","an-nisa","al-maidah",
+"al-anam","al-araf","al-anfal","at-tawbah","yunus",
+"hud","yusuf","ar-rad","ibrahim","al-hijr",
+"an-nahl","al-isra","al-kahf","maryam","ta-ha",
+"al-anbiya","al-hajj","al-muminun","an-nur","al-furqan",
+"ash-shuara","an-naml","al-qasas","al-ankabut","ar-rum",
+"luqman","as-sajda","al-ahzab","saba","fatir",
+"ya-sin","as-saffat","sad","az-zumar","ghafir",
+"fussilat","ash-shura","az-zukhruf","ad-dukhan","al-jathiya",
+"al-ahqaf","muhammad","al-fath","al-hujurat","qaf",
+"adh-dhariyat","at-tur","an-najm","al-qamar","ar-rahman",
+"al-waqia","al-hadid","al-mujadila","al-hashr","al-mumtahina",
+"as-saff","al-jumuah","al-munafiqun","at-taghabun","at-talaq",
+"at-tahrim","al-mulk","al-qalam","al-haqqa","al-maarij",
+"nuh","al-jinn","al-muzzammil","al-muddathir","al-qiyama",
+"al-insan","al-mursalat","an-naba","an-naziat","abasa",
+"at-takwir","al-infitar","al-mutaffifin","al-inshiqaq","al-buruj",
+"at-tariq","al-ala","al-ghashiya","al-fajr","al-balad",
+"ash-shams","al-layl","ad-duha","ash-sharh","at-tin",
+"al-alaq","al-qadr","al-bayyina","az-zalzalah","al-adiyat",
+"al-qaria","at-takathur","al-asr","al-humaza","al-fil",
+"quraysh","al-maun","al-kawthar","al-kafirun","an-nasr",
+"al-masad","al-ikhlas"
+];
+
+const container = document.getElementById("surahContainer");
+const input = document.getElementById("searchInput");
+
+
+// ===== عرض السور =====
+function display(list){
+    container.innerHTML = "";
+
+    list.forEach((name, index) => {
+
+        const div = document.createElement("div");
+        div.className = "surah-box";
+
+        div.innerHTML = `
+            <span>${index + 1}</span>
+            <span>${name}</span>
+        `;
+
+        div.onclick = () => {
+            window.open(`https://quran.com/${surahLinks[index]}`, "_blank");
+        };
+
+        container.appendChild(div);
+    });
+}
+
+
+// ===== البحث =====
+input.addEventListener("input", () => {
+
+    const value = input.value.trim();
+
+    const filtered = surahs.filter(s =>
+        s.includes(value)
+    );
+
+    display(filtered);
+});
+// ===== أول تحميل =====
+display(surahs);
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const zekrText = document.getElementById("zekrText");
+    const countEl = document.getElementById("count");
+    const rewardEl = document.getElementById("rewardCount");
+    const btn = document.getElementById("tasbeehBtn");
+
+    if (!zekrText || !countEl || !rewardEl || !btn) return;
+
+    // ===== الأذكار =====
+    const azkar = [
+        "سبحان الله ",
+        "استغفر الله",
+        "الحمد لله",
+        "الله أڪبر", 
+        "سبحان الله العظيم سبحان الله وبحمده", 
+        "لا حول ولا قوة إلا بالله ",
+        "أستغفر الله العظيم الذي لا إله إلا هو الحي القيوم واتوب إليه", 
+        "اللهم أغفر لي ", 
+        "لا  إله إلا أنت سبحانك إني كنت من الظالمين ", 
+        "لا إله إلا الله",
+        "اللهم صل وسلم على نبينا محمد", 
+        
+    ];
+
+    let index = 0;
+
+    // ===== يوم جديد =====
+    const today = new Date().toDateString();
+
+    if (localStorage.getItem("tasbeeh_day") !== today) {
+        localStorage.setItem("tasbeeh_day", today);
+        localStorage.setItem("reward", 0);
+    }
+
+    // ===== الحسنات =====
+    let reward = parseInt(localStorage.getItem("reward")) || 0;
+
+    rewardEl.innerText = reward;
+
+    // ===== مفتاح حفظ كل ذكر =====
+    function getKey(name) {
+        return "zekr_" + name;
+    }
+
+    function loadCount() {
+        return parseInt(localStorage.getItem(getKey(azkar[index]))) || 0;
+    }
+
+    function saveCount(val) {
+        localStorage.setItem(getKey(azkar[index]), val);
+    }
+
+    function updateUI() {
+        zekrText.innerText = azkar[index];
+        countEl.innerText = loadCount();
+    }
+
+    updateUI();
+
+    // ===== التسبيح =====
+    btn.addEventListener("click", () => {
+
+        let current = loadCount();
+        current++;
+
+        saveCount(current);
+
+        countEl.innerText = current;
+
+        // ×10 حسنات
+        reward += 10;
+
+        rewardEl.innerText = reward;
+
+        localStorage.setItem("reward", reward);
+    });
+
+let startX = 0;
+
+zekrText.addEventListener("touchstart", (e) => {
+    startX = e.touches[0].clientX;
+});
+
+zekrText.addEventListener("touchend", (e) => {
+
+    let endX = e.changedTouches[0].clientX;
+    let diff = endX - startX;
+
+    // لازم حركة واضحة
+    if (Math.abs(diff) > 50) {
+
+        // 👉 سحب يمين = التالي
+        if (diff < 0) {
+            index++;
+            if (index >= azkar.length) {
+                index = 0;
+            }
+        }
+
+        // 👈 سحب شمال = السابق
+        else {
+            index--;
+            if (index < 0) {
+                index = azkar.length - 1;
+            }
+        }
+
+        updateUI();
+    }
+});
+});   
+
+
+
+
+// ===== الرسائل (تقدر تزود لحد 100 سنة براحتك) =====
+
+const messages = [
+    "  ثم تكتشف أنك قلقت أكثر من اللازم، وخفت أكثر من اللازم، وظننت به الظنون، وأهلكت نفسك في التفكير معتقدًا أنَّ الأمر بيديك، وتَمُرّ العاصفة فترى تدبيره وحكمته في الأمر فتستحي من نفسك وتطلب عفوه وتتيقَّن أنَّ ربّ الخير لا يأتي إلا بالخير💛",
+    " عندما يأتيك عوض الله ستكتشف أن كل الأبواب التي أُغلِقت في وجهك أُغلِقت لتُفتح لك أبوابٌ أفضل بكثير منها، ستكتشف أن كل شيء حُرِمت منه رُحِمت من شرّه، وأن كل ما لم تحصل عليه عوَّضك الله بأفضل منه، إنَّ عوض الله إذا حلّ أنساك ما فقدت 💛 ",
+    "  افتكر إن السِلمه المكسورة بتخليك تطلع درجتين بخطوة واحدةالعقبات مُهمة💛 ",
+    "إن الله يحب الصابرين",
+    "ربك أرحم بك مما تتخيل", 
+    
+    " يُدَبِّرُ الْأَمْرَ مِنَ السَّمَاءِ إِلَى الْأَرْضِ",
+    
+    " الله يعوض وعوض الله أجمل من كل التوقعات💛 ", 
+    
+    " اطمئن لا خيبات في الدُعاء، إمَّا مُجاب أو مرفوعُ به أذى أو أجر مُدَّخر 💛 ", 
+    
+    " يؤتكم خيراً مما أُخذ منكم كل فقد وراه عوض، وكل عوض أفضل من اللي اتفقد", 
+    
+    "يوم جديد ردّ اللّٰه إليك روحك، وأذِنَ لك بفرصة جديدة لذكره، صفحة بيضاء جديدة فاكتب فيها ما تعمُر به آخرتك الباقية، ولا تُسوّدها بهموم دنياك الفانية، فاللهم وجّهنا لما خلقتنا له، واصرفنا عمّا نهيتنا عنه، ولا تشغلنا بما تكفّلت لنا به💛", 
+    "أفعل ما تحب فعله وتمسك بالامور التي تجعلك تعيش الحياة بشكل إيجابي 🌻", 
+    "أحياناً يبدو لك أن الأمور معقدة ولكن الله سوف ييسر لك الطرق ،فلا تيأس.🌼🕊️✨ ", 
+    "مفيش مشكلة تكتشف إنك مكنتش صح امبارح وتقرر تبقي صح النهارده، نهارك لذيذ وبيضحك 💛", 
+    "قد يبتليك الله ليكشف لك قلوب ادّعت محبتك فلا تحزن 💛 ", 
+  "نظرة رحمة من الله لقلبك كفيلةٌ بترتيب كل هذه الفوضى،بداخلك فاطلب تلك النظرة وألِح.",
+  "جزاء حسن الظن أن تنال ما ظننت و بعد تعبك ده كله هتتكافئ بجبر ماتتصوروش ",
+  "توقف عن كونك لا ترى في مسعاك سوى الهزيمة، علي المرء أن يكون حنونًا علي نفسه، حتي وإن كانت خطواته مُبعثرة وجهده أقل 💛 ",
+  "أحسن الظن بأقدارك فإنها تأتي مُحملّة بظنونك💛",
+  "أحياناً يبدو لك أن الأمور معقدة ولكن الله سوف ييسر لك الطرق ،فلا تيأس.🌼🕊️✨ ",
+  "حتي و إن إستحالت سيفرجها الله بلطفه و كرمه 💌🧡 ",
+  "صلي على النبي ",
+  "أذڪر الله ڪثيرا",
+  "",
+    "مهما كان اليوم صعب افتكر إنك لسه بتحاول ودي لوحدها شجاعة كبيرة في ناس كتير استسلمت من أول خطوة، لكن إنت لسه واقف ولسه بتحلم، ولسه بتحارب عشان توصل اهدى شوية وخد نفس وخلي عندك يقين إن ربنا شايلك للأحسن حتى لو الطريق طويل كل تعب ليه نهاية وكل دعوة صادقة ليها وقت استجابة جميل", 
+    "مش لازم تبقى قوي طول الوقت. عادي تتعب، عادي تحس إنك مخنوق، وعادي تقف شوية ترتاح المهم متفقدش الأمل في لحظة واحدة ربنا يقدر يغيّر كل حاجة كنت فاكر إنها مستحيلة فادعي واسعى وسيب الباقي على الله لأن اللي عند ربنا دايمًا أجمل من توقعاتك", 
+    "أحيانًا ربنا بيأخر الحاجة اللي نفسك فيها مش عشان يمنعها عنك، لكن عشان يديها لك في الوقت الصح وبالشكل اللي يريح قلبك فمتستعجلش رزقك ولا تقارن طريقك بحد كل واحد ليه رحلته وليه معجزته الخاصة اللي هتيجي في وقتها خليك ثابت وكمّل وربنا شايف تعبك ودعواتك كلها", 
+    "إستغفر ربك ان الله غفور الرحيم", 
+    "لا تنتظر جبراً من أحد، الجبّار يسمعك ", 
+];
+
+
+// ===== حساب اليوم الحقيقي =====
+
+// تاريخ البداية (ممكن تغيّره لأي تاريخ أنت عايزه)
+const startDate = new Date("2006-05-22");
+
+// التاريخ الحالي
+const now = new Date();
+
+// الفرق بالأيام
+const diffTime = now - startDate;
+const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+
+
+// ===== اختيار الرسالة =====
+
+const index = diffDays % messages.length;
+
+const messageEl = document.getElementById("dailyText");
+
+if(messageEl){
+    messageEl.innerText = messages[index];
+}
+
+
+// ===== عرض التاريخ =====
+
+const dateEl = document.getElementById("todayDate");
+
+if(dateEl){
+    dateEl.innerText = now.toLocaleDateString("ar-EG");
+}
+
+
+// ===== الساعة الحية =====
+
+function updateClock(){
+
+    const timeEl = document.getElementById("currentTime");
+
+    if(timeEl){
+        const t = new Date();
+
+        timeEl.innerText = t.toLocaleTimeString("ar-EG", {
+            hour: "2-digit",
+            minute: "2-digit"
+        });
+    }
+}
+
+updateClock();
+setInterval(updateClock, 1000);
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    function updateClock(){
+
+        const timeEl = document.getElementById("currentTime");
+        const dateEl = document.getElementById("todayDate");
+
+        const now = new Date();
+
+        if(timeEl){
+            timeEl.innerText = now.toLocaleTimeString("en-US", {
+                hour: "2-digit",
+                minute: "2-digit",
+                hour12: true
+            });
+        }
+
+        if(dateEl){
+            dateEl.innerText = now.toLocaleDateString("en-US");
+        }
+    }
+
+    updateClock();
+    setInterval(updateClock, 1000);
+
+});
+
+
+
+
+
+
+let progressInterval = null;
+let progressValue = 0;
+let currentFile = null;
+
+// ===== START DOWNLOAD =====
+function startDownload(fileUrl){
+
+    const modal = document.getElementById("downloadModal");
+    const bar = document.getElementById("progress");
+    const percent = document.getElementById("percent");
+    const doneText = document.getElementById("doneText");
+    const title = document.querySelector(".modal-title");
+
+    currentFile = fileUrl;
+
+    // reset
+    progressValue = 0;
+    bar.style.width = "0%";
+    percent.innerText = "0%";
+    doneText.style.display = "none";
+
+    title.innerText = "Downloading...";
+
+    modal.classList.add("show");
+
+    clearInterval(progressInterval);
+
+    progressInterval = setInterval(() => {
+
+        progressValue += Math.random() * 6;
+
+        if(progressValue >= 100){
+            progressValue = 100;
+
+            bar.style.width = "100%";
+            percent.innerText = "100%";
+
+            clearInterval(progressInterval);
+
+            title.innerText = "Completed ✔";
+            doneText.style.display = "block";
+
+            // download file
+            const a = document.createElement("a");
+            a.href = currentFile;
+            a.download = currentFile.split("/").pop();
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+
+            setTimeout(() => {
+                modal.classList.remove("show");
+            }, 1500);
+
+            return;
+        }
+
+        bar.style.width = progressValue + "%";
+        percent.innerText = Math.floor(progressValue) + "%";
+
+    }, 120);
+}
+
+// ===== CANCEL =====
+function cancelDownload(){
+
+    const modal = document.getElementById("downloadModal");
+
+    clearInterval(progressInterval);
+
+    progressInterval = null;
+    progressValue = 0;
+
+    modal.classList.remove("show");
+}
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const track = document.getElementById("track");
+    const dotsContainer = document.getElementById("dots");
+
+    if (!track || !dotsContainer) return;
+
+    let index = 0;
+    const slides = track.querySelectorAll(".slide");
+
+    // ===== create dots =====
+    slides.forEach((_, i) => {
+
+        const dot = document.createElement("span");
+
+        if (i === 0) dot.classList.add("active");
+
+        dot.addEventListener("click", () => goTo(i));
+
+        dotsContainer.appendChild(dot);
+    });
+
+    function goTo(i) {
+
+        index = i;
+
+        track.style.transform = `translateX(-${i * 100}%)`;
+
+        document.querySelectorAll("#dots span").forEach((d, idx) => {
+            d.classList.toggle("active", idx === i);
+        });
+    }
+
+    // ===== swipe =====
+    let startX = 0;
+
+    track.addEventListener("touchstart", (e) => {
+        startX = e.touches[0].clientX;
+    });
+
+    track.addEventListener("touchend", (e) => {
+
+        let endX = e.changedTouches[0].clientX;
+
+        if (startX - endX > 50) {
+            if (index < slides.length - 1) {
+                goTo(index + 1);
+            }
+        }
+
+        if (endX - startX > 50) {
+            if (index > 0) {
+                goTo(index - 1);
+            }
+        }
+    });
+
+});
+document.addEventListener("DOMContentLoaded", function(){    
+
+let index2 = 0;    
+
+const track2 = document.getElementById("track-css");    
+const slides2 = track2 ? track2.querySelectorAll(".slide") : [];    
+const dotsContainer2 = document.getElementById("dots-css");    
+
+if(!track2) return;
+
+// create dots
+slides2.forEach((_, i) => {    
+    const dot = document.createElement("span");    
+    if(i === 0) dot.classList.add("active");    
+
+    dot.addEventListener("click", () => goTo(i));    
+    dotsContainer2.appendChild(dot);    
+});    
+
+function goTo(i){    
+    index2 = i;    
+    track2.style.transform = `translateX(-${i * 100}%)`;    
+
+    document.querySelectorAll("#dots-css span").forEach((d, idx) => {    
+        d.classList.toggle("active", idx === i);    
+    });    
+}    
+
+let startX = 0;    
+
+track2.addEventListener("touchstart", (e) => {    
+    startX = e.touches[0].clientX;    
+});    
+
+track2.addEventListener("touchend", (e) => {    
+    let endX = e.changedTouches[0].clientX;    
+
+    if(startX - endX > 50){    
+        if(index2 < slides2.length - 1){    
+            goTo(index2 + 1);    
+        }    
+    }    
+
+    if(endX - startX > 50){    
+        if(index2 > 0){    
+            goTo(index2 - 1);    
+        }    
+    }    
+});    
+
+});
+
+
+
+document.addEventListener("DOMContentLoaded", function(){    
+
+let index3 = 0;    
+
+const track3 = document.getElementById("track-js");    
+const slides3 = track3 ? track3.querySelectorAll(".slide") : [];    
+const dotsContainer3 = document.getElementById("dots-js");    
+
+if(!track3) return;
+
+// dots
+slides3.forEach((_, i) => {    
+    const dot = document.createElement("span");    
+    if(i === 0) dot.classList.add("active");    
+
+    dot.addEventListener("click", () => goTo(i));    
+    dotsContainer3.appendChild(dot);    
+});    
+
+function goTo(i){    
+    index3 = i;    
+    track3.style.transform = `translateX(-${i * 100}%)`;    
+
+    document.querySelectorAll("#dots-js span").forEach((d, idx) => {    
+        d.classList.toggle("active", idx === i);    
+    });    
+}    
+
+let startX = 0;    
+
+track3.addEventListener("touchstart", (e) => {    
+    startX = e.touches[0].clientX;    
+});    
+
+track3.addEventListener("touchend", (e) => {    
+    let endX = e.changedTouches[0].clientX;    
+
+    if(startX - endX > 50){    
+        if(index3 < slides3.length - 1){    
+            goTo(index3 + 1);    
+        }    
+    }    
+
+    if(endX - startX > 50){    
+        if(index3 > 0){    
+            goTo(index3 - 1);    
+        }    
+    }    
+});    
+
+});
+
+
+let deferredPrompt;
+
+const installBtn = document.getElementById("installBtn");
+
+// إخفاء الزر أولاً
+installBtn.style.display = "none";
+
+// السماح بالتثبيت
+window.addEventListener("beforeinstallprompt", (e) => {
+
+    e.preventDefault();
+
+    deferredPrompt = e;
+
+    installBtn.style.display = "flex";
+
+});
+
+// الضغط على الزر
+installBtn.addEventListener("click", async () => {
+
+    if (!deferredPrompt) return;
+
+    deferredPrompt.prompt();
+
+    await deferredPrompt.userChoice;
+
+    deferredPrompt = null;
+
+    installBtn.style.display = "none";
+
+});
+
+
+
+
+const circles = document.querySelectorAll(".circle");
+
+circles.forEach(circle => {
+
+    const percent = circle.getAttribute("data-percent");
+    const color = circle.getAttribute("data-color");
+
+    const progress = circle.querySelector(".progress");
+
+    const radius = 38;
+    const circumference = 2 * Math.PI * radius;
+
+    const offset =
+        circumference - (percent / 100) * circumference;
+
+    progress.style.strokeDasharray = circumference;
+
+    progress.style.stroke = color;
+
+    setTimeout(() => {
+        progress.style.strokeDashoffset = offset;
+    }, 300);
+
+});
+
+
+
+
+
+
+
+
+
+window.addEventListener("load", () => {
+
+    const items = document.querySelectorAll(".skill-item");
+
+    items.forEach(item => {
+
+        const percentEl = item.querySelector(".skill-percent");
+        const bar = item.querySelector(".skill-progress");
+
+        let target = +percentEl.getAttribute("data-target");
+
+        let count = 0;
+
+        let speed = 100; // سرعة واحدة ثابتة للجميع
+
+        percentEl.innerText = "0%";
+        bar.style.width = "0%";
+
+        let interval = setInterval(() => {
+
+            count++;
+
+            if (count > target) {
+                count = target;
+                clearInterval(interval);
+            }
+
+            // الرقم يتحرك
+            percentEl.innerText = count + "%";
+
+            // الشريط يتحرك نفس الوقت
+            bar.style.width = count + "%";
+
+        }, speed);
+
+    });
+
+});
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+}
+
+
+
+</script>
+</body>
+</html>
